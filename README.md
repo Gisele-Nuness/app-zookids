@@ -82,7 +82,9 @@ Crianças de 3 a 8 anos que estejam aprendendo sobre os animais.
 
 ## 👩‍💻 Desenvolvido por
 
-**Gisele Nunes**  
-[LinkedIn](https://www.linkedin.com/in/gisele-nuness)  
-[GitHub](https://github.com/Gisele-Nuness)
+**Gisele Nunes e Esther Nascimento**  
+[LinkedIn Gisele](https://www.linkedin.com/in/gisele-nuness)
+[LinkedIn Esther](https://www.linkedin.com/in/esthernascimentooficial/)
 
+[GitHub Gisele](https://github.com/Gisele-Nuness)
+[GitHub Esther](https://github.com/esthernascimento)
